@@ -17,9 +17,7 @@ Files:
 - `data/utegymsindex-2026.csv` (UTF-8, comma separated)
 - `data/utegymsindex-2026.json`
 
-Columns: rank (shared rank for equal values), municipality code, municipality, county code, population, outdoor gyms, at_least, confidence, basis, outdoor gyms per 10,000, OpenStreetMap sites, raw OpenStreetMap points, lit tracks, lit tracks per 10,000, sources, and the municipality's page on amblecoach.com.
-
-Method, charts and the full ranking in Swedish: **https://amblecoach.com/sv/data/utegymsindex/**
+Columns: rank (shared rank for equal values), municipality code, municipality, county code, population, outdoor gyms, at_least, confidence, basis, outdoor gyms per 10,000, OpenStreetMap sites, raw OpenStreetMap points, lit tracks, lit tracks per 10,000, sources, and the municipality's page on our previous site (no longer online).
 
 ## Sources and caveats
 
@@ -30,9 +28,9 @@ The place-level data behind the counts is in [utegym-sverige](https://github.com
 
 ## Licence
 
-[ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), because the counts are derived from OpenStreetMap. Credit: "Utegymsindex 2026, Amble (amblecoach.com), data © OpenStreetMap contributors".
+[ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), because the counts are derived from OpenStreetMap. Credit: "Utegymsindex 2026, Amble (amble.coach), data © OpenStreetMap contributors".
 
-Made by [Amble](https://amblecoach.com).
+Made by [Amble](https://amble.coach).
 
 ## Cite
 

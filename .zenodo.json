@@ -1,7 +1,7 @@
 {
   "upload_type": "dataset",
   "title": "Utegymsindex 2026: outdoor gyms per 10,000 residents in Sweden's 290 municipalities",
-  "description": "<p>Outdoor gyms and lit exercise tracks per 10,000 residents for every Swedish municipality, with rank, checked on 23 November 2026. Counts come from the municipality's own list where one exists (43 municipalities); otherwise the highest of Naturkartan, OpenStreetMap (points at one place merged into one site) and named outdoor gyms on municipal, tourism or news pages, marked as a minimum with a confidence level and sources per municipality. Population from Statistics Sweden (SCB, 2025).</p><p>Method, charts and the full ranking: <a href=\"https://amblecoach.com/sv/data/utegymsindex/\">amblecoach.com/sv/data/utegymsindex</a>.</p>",
+  "description": "<p>Outdoor gyms and lit exercise tracks per 10,000 residents for every Swedish municipality, with rank, checked on 23 November 2026. Counts come from the municipality's own list where one exists (43 municipalities); otherwise the highest of Naturkartan, OpenStreetMap (points at one place merged into one site) and named outdoor gyms on municipal, tourism or news pages, marked as a minimum with a confidence level and sources per municipality. Population from Statistics Sweden (SCB, 2025).</p><p>Method, charts and the full ranking: <a href=\"https://amble.coach">amble.coach/sv/data/utegymsindex</a>.</p>",
   "creators": [
     {
       "name": "Adolfsson, Oskar",
@@ -22,7 +22,7 @@
   "access_right": "open",
   "related_identifiers": [
     {
-      "identifier": "https://amblecoach.com/sv/data/utegymsindex/",
+      "identifier": "https://amble.coach",
       "relation": "isSupplementTo",
       "scheme": "url",
       "resource_type": "other"
